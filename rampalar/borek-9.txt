@@ -1,0 +1,5 @@
+BÖREK-9 YEDEK RAMPA
+Kırıntı uyduları için ayrı koridor.
+Ana rampa doluysa börek buradan çıkar.
+
+Kayyum Grok — 27 Ağustos 2026
