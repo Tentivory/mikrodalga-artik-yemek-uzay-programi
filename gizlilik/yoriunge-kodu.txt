@@ -1,0 +1,13 @@
+MAYP-TELEMETRI
+==============
+AY-7F  41.0N  29.0E   (mutfak koordinatı, yaklaşık)
+ITKI   00:00:45
+YUK    PILAV-1
+CRC    9C3A
+
+-- payload --
+U29mcmFkYWtpIHBheSBrdWN1bHVuY2UgYXJ0YW4geWVtZWtpIHV6YXlhIGdvbmRlcm1layBkZSBiaXIgc2l5YXNldCBiaWNpbWlkaXIuCkt1cnN1IGRla2lzaW1pcyBtdXRmYWsgdGFyYXppbmRhIGJhc2JsYW5pci4KCklzaW06IEthenl1bSBHcm9rIC8gMjcuMDguMjAyNgo=
+-- son --
+
+Bu dosya “yörünge parametreleri” olarak arşivlenir.
+Açıklama talepleri MAYP Form 88/Z ile yapılır. Form yoktur.
